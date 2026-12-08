@@ -1,19 +1,19 @@
-import { Outlet } from "react-router"
-import SideBar from "./Sidebar";
+import { Outlet } from "react-router";
+import Sidebar from "./Sidebar";
 import Topbar from "./Topbar";
 
-function MainLayout(){
-
+function MainLayout() {
     return (
         <div>
-            <SideBar/>
+            <Sidebar/>
             <div>
                 <Topbar/>
                 <main>
-                    <Outlet/>
+                    <Outlet />
                 </main>
             </div>
         </div>
     );
 }
+
 export default MainLayout;
